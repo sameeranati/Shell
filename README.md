@@ -1,4 +1,4 @@
 # Shell
 Schell Scripts
-detailed description for reference
+detailed description for reference and practise
 
